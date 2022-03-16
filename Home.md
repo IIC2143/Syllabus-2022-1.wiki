@@ -1,0 +1,14 @@
+# ¡Bienvenidos a la wiki del curso IIC2143 - Ingeniería de Software!
+
+En esta wiki podrán encontrar guías de set-up e información para el comienzo de su proyecto semestral, específicamente:
+
+* ¿Qué tecnologías usaremos?
+* Setup Mac
+* Setup Ubuntu
+* Rubocop
+* SimpleCov
+* Heroku
+
+## Contexto
+
+Durante el semestre trabajarán en un proyecto desarrollando en Ruby on Rails (Ruby=lenguaje, Rails=framework). Trabajaremos con Git para controlar cambios y no pisarle los zapatos a los demás, y Heroku para vivir la experiencia de hacer deploy a un servidor de nuestra aplicación.
