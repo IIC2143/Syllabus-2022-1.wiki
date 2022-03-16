@@ -4,8 +4,8 @@
 
 Enlaces interesantes:
 
-* [Programas básicos para ejemplificar conceptos] (https://github.com/daleal/ruby-examples)
-* [Try Ruby] (https://www.pluralsight.com/search?q=ruby)
+* [Programas básicos para ejemplificar conceptos](https://github.com/daleal/ruby-examples)
+* [Try Ruby](https://www.pluralsight.com/search?q=ruby)
 
 # Ruby on Rails
 
