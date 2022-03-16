@@ -5,9 +5,9 @@ En esta wiki podrán encontrar guías de set-up e información para el comienzo 
 * ¿Qué tecnologías usaremos?
 * [Setup Mac](https://github.com/iic2143/syllabus/wiki/Setup-Mac)
 * [Setup Ubuntu](https://github.com/iic2143/syllabus/wiki/Setup-Ubuntu)
-* Rubocop
-* SimpleCov
-* Heroku
+* [Rubocop](https://github.com/iic2143/syllabus/wiki/Rubocop)
+* [SimpleCov](https://github.com/iic2143/syllabus/wiki/SimpleCov)
+* [Heroku](https://github.com/iic2143/syllabus/wiki/Heroku)
 
 ## Contexto
 
