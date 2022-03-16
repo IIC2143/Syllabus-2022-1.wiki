@@ -3,8 +3,8 @@
 En esta wiki podrán encontrar guías de set-up e información para el comienzo de su proyecto semestral, específicamente:
 
 * ¿Qué tecnologías usaremos?
-* Setup Mac
-* Setup Ubuntu
+* [Setup Mac](https://github.com/iic2143/syllabus/wiki/Setup-Mac)
+* [Setup Ubuntu](https://github.com/iic2143/syllabus/wiki/Setup-Ubuntu)
 * Rubocop
 * SimpleCov
 * Heroku
