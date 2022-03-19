@@ -1,6 +1,6 @@
 # Manual de Instalación
 
-## Paso Número 1
+## 1. Instalar WSL
 
 **¿Estás usando Windows?** 
 
@@ -14,7 +14,7 @@ Luego, les recomendamos que instalen, desde Microsoft Store, algún lanzamiento 
 
 De ahora en adelante, al referirnos a "la consola" o "el terminal", aquellos utilizando Windows deben utilizar la consola de Ubuntu.
 
-## Paso Número 2
+## 2. Dependencias
 
 Instalar las dependencias necesarias. Para eso, desde la consola, se deben ejecutar los siguientes comandos:
 
@@ -23,7 +23,7 @@ sudo apt-get update
 sudo apt-get install build-essential patch liblzma-dev libpq-dev
 ```
 
-## Paso Número 3
+## 3. Ruby Version Manager
 
 Instalar _Ruby Version Manager_, también conocido como _rvm_. Para eso, ejecutar los siguientes comandos desde la consola:
 
@@ -40,7 +40,7 @@ Para verificar que _rvm_ se instaló correctamente, **reinicia tu consola** y co
 rvm -v
 ```
 
-## Paso Número 4
+## 4. PostgresSQL
 
 Instalar PostgreSQL en tu máquina. Para eso, ejecutaremos el siguiente comando:
 
@@ -48,7 +48,7 @@ Instalar PostgreSQL en tu máquina. Para eso, ejecutaremos el siguiente comando:
 sudo apt-get install postgresql postgresql-contrib
 ```
 
-## Paso Número 5
+## 5. Ruby y Rails
 
 Instalar Ruby 2.6 e instalar Ruby on Rails 6.0.4
 
@@ -57,7 +57,7 @@ rvm install 2.6
 gem install rails -v 6.0.4
 ```
 
-## Paso Número 6
+## 6. Node
 
 Ahora tenemos que instalar Node (un [_runetime_](https://en.wikipedia.org/wiki/Runtime_library) de JavaScript), para lo que utilizaremos _Node Version Manager_ o _nvm_ (las versiones más recientes de RoR necesitan Node).
 
@@ -72,7 +72,7 @@ nvm install --lts
 ```
 
 
-## Paso Número 7
+## 7. PostgreSQL: superuser
 
 Ahora lo último antes de iniciar el proyecto! Debemos crear un nuevo `superuser` de PostgreSQL. Para esto primero debemos iniciar un servicio de PostgreSQL, ejecutando el siguiente comando:
 
@@ -96,7 +96,7 @@ Ojo con que la contraseña esté entre comillas simples.
 
 Para salir de la consola de postgres corre `\q`.
 
-## Paso Número 8
+## 8. ¡Crear proyecto!
 
 Ya tenemos todo para iniciar nuestro proyecto. Para esto, dirígete a la consola y ejecuta el siguiente comando:
 
@@ -118,7 +118,7 @@ Y por último, corremos el siguiente comando que instalará sus dependencias del
 bundle install
 ```
 
-## Paso Número 9
+## 9. .env y database.yml
 
 Ahora vamos a abrir el proyecto recién creado en nuestro editor favorito. Si tienes VS Code puedes correr `code .`.
 
@@ -158,7 +158,7 @@ production:
 
 Recuerda reemplazar <nombre proyecto> por el nombre que elegiste para el proyecto.
 
-## Paso Número 10
+## 10. Crear base de datos
 
 Necesitamos una base de datos para tu app! El siguiente comando creará una por ti:
 
@@ -166,16 +166,16 @@ Necesitamos una base de datos para tu app! El siguiente comando creará una por 
 rails db:create
 ```
 
-## Paso 11
+## 11. Yarn y webpacker
 
-Como estamos usando rails 6, para que funcionen correctamente las nuevas funcionalidades deberemos instalar yarn e instalar un webpack (Si quieres investigar más sobre el webpack puedes verlo [aquí](https://guides.rubyonrails.org/webpacker.html)):
+Como estamos usando rails 6, para que funcionen correctamente las nuevas funcionalidades deberemos instalar yarn e instalar un webpacker (Si quieres investigar más sobre el webpacker puedes verlo [aquí](https://guides.rubyonrails.org/webpacker.html)):
 
 ```
 npm install --global yarn
 rails webpacker:install
 ```
 
-## Paso Número 12
+## 12. ¡Correr el servidor!
 
 Ahora utilizando tu consola, corre el servidor del proyecto con el siguiente comando:
 
