@@ -74,6 +74,9 @@ Ojo con que la contraseña esté entre comillas simples.
 
 Para salir de la consola de postgres corre `\q`.
 
+## 6. Node
+
+
 ## 6. ¡Crear proyecto!
 
 Ya tenemos todo para iniciar nuestro proyecto. Para esto, dirígete a la consola y ejecuta el siguiente comando:
