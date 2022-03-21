@@ -76,8 +76,20 @@ Para salir de la consola de postgres corre `\q`.
 
 ## 6. Node
 
+Ahora tenemos que instalar Node (un runetime de JavaScript): (las versiones más recientes de RoR necesitan Node).
 
-## 6. ¡Crear proyecto!
+```bash
+brew install node
+```
+
+Reinicia tu consola y luego corre
+
+
+```bash
+npm -v
+```
+
+## 7. ¡Crear proyecto!
 
 Ya tenemos todo para iniciar nuestro proyecto. Para esto, dirígete a la consola y ejecuta el siguiente comando:
 
@@ -99,7 +111,7 @@ Y por último, corremos el siguiente comando que instalará sus dependencias del
 bundle install
 ```
 
-## 7. .env y database.yml
+## 8. .env y database.yml
 
 Ahora vamos a abrir el proyecto recién creado en nuestro editor favorito. Si tienes VS Code puedes correr `code .` o arrastrar la carpeta al ícono del editor.
 
@@ -139,7 +151,7 @@ production:
   url: <%= ENV["DATABASE_URL"] %>
 ```
 
-## 8. Crear base de datos
+## 9. Crear base de datos
 
 Necesitamos una base de datos para tu app! El siguiente comando creará una por ti:
 
@@ -147,7 +159,7 @@ Necesitamos una base de datos para tu app! El siguiente comando creará una por 
 rails db:create
 ```
 
-## 9. Yarn y webpacker
+## 10. Yarn y webpacker
 
 Como estamos usando rails 6, para que funcionen correctamente las nuevas funcionalidades deberemos instalar yarn e instalar un webpacker (Si quieres investigar más sobre el webpacker puedes verlo [aquí](https://guides.rubyonrails.org/webpacker.html)):
 
@@ -156,7 +168,7 @@ npm install --global yarn
 rails webpacker:install
 ```
 
-## 10. ¡Correr el servidor!
+## 11. ¡Correr el servidor!
 
 Ahora utilizando tu consola, corre el servidor del proyecto con el siguiente comando:
 
