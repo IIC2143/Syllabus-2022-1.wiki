@@ -2,12 +2,12 @@
 
 En esta wiki podrán encontrar guías de set-up e información para el comienzo de su proyecto semestral, específicamente:
 
-* [¿Qué tecnologías usaremos?](https://github.com/IIC2143/Syllabus/wiki/%C2%BFQu%C3%A9-tecnolog%C3%ADas-usaremos%3F)
-* [Setup Mac](https://github.com/iic2143/syllabus/wiki/Setup-Mac)
-* [Setup Ubuntu](https://github.com/IIC2143/Syllabus/wiki/Setup-Ubuntu---Windows)
-* [Rubocop](https://github.com/iic2143/syllabus/wiki/Rubocop)
-* [SimpleCov](https://github.com/iic2143/syllabus/wiki/SimpleCov)
-* [Heroku](https://github.com/iic2143/syllabus/wiki/Heroku)
+* [¿Qué tecnologías usaremos?](https://github.com/IIC2143/Syllabus-2022-1/wiki/%C2%BFQu%C3%A9-tecnolog%C3%ADas-usaremos%3F)
+* [Setup Mac](https://github.com/iic2143/syllabus-2022-1/wiki/Setup-Mac)
+* [Setup Ubuntu](https://github.com/IIC2143/Syllabus-2022-1/wiki/Setup-Ubuntu---Windows)
+* [Rubocop](https://github.com/iic2143/syllabus-2022-1/wiki/Rubocop)
+* [SimpleCov](https://github.com/iic2143/syllabus-2022-1/wiki/SimpleCov)
+* [Heroku](https://github.com/iic2143/syllabus-2022-1/wiki/Heroku)
 
 ## Contexto
 
